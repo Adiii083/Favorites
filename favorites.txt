@@ -2,3 +2,8 @@ FAVORITE FOODS
 - Pizza
 - Biryani
 - Pasta
+
+FAVORITE MOVIES
+- Interstellar
+- 3 Idiots
+- Inception
